@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Mon Emploi du Temps</title>
+</head>
+<body>
+
+    <h2 align="center">Emploi Du Temps — IAIL S2</h2>
+
+    <table border="1" width="100%">
+        <tr>
+            <th>Jours</th>
+            <th>9h - 10h30</th>
+            <th>10h30 - 12h</th>
+            <th>12h15 - 13h45</th>
+            <th>13h45 - 15h15</th>
+            <th>15h30 - 17h</th>
+            <th>17h - 18h30</th>
+        </tr>
+
+        <tr>
+            <td><b>Lundi</b></td>
+            <td>Python 2 (Cours)</td>
+            <td>Algo/C 2 (Cours)</td>
+            <td></td>
+            <td>Algo/C 2 (TD/TP)</td>
+            <td>Python 2 (TD/TP)</td>
+            <td>Python 2 (TD/TP)</td>
+        </tr>
+
+        <tr>
+            <td><b>Mardi</b></td>
+            <td>Python 2 (TD/TP)</td>
+            <td></td>
+            <td>Digital Skills (Cours)</td>
+            <td>Digital Skills (TD/TP)</td>
+            <td></td>
+            <td></td>
+        </tr>
+
+        <tr>
+            <td><b>Mercredi</b></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>Algo/C 2 (TD/TP)</td>
+            <td>Algebre 2 (TD)</td>
+            <td>Analyse 2 (TD)</td>
+        </tr>
+
+        <tr>
+            <td><b>Jeudi</b></td>
+            <td>Traitement Signal (Cours)</td>
+            <td>Traitement Signal (TD)</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+
+        <tr>
+            <td><b>Vendredi</b></td>
+            <td>Algebre 2 (Cours)</td>
+            <td>Analyse 2 (Cours)</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+
+        <tr>
+            <td><b>Samedi</b></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>Web 1 (TD/TP)</td>
+            <td>Web 1 (Cours)</td>
+            <td>Web 1 (TD/TP)</td>
+        </tr>
+    </table>
+
+</body>
+</html>
